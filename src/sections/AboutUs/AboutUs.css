@@ -1,0 +1,160 @@
+.about-freshsip {
+  padding: clamp(1.5rem, 3.2vw, 3rem) clamp(1.25rem, 4vw, 4rem) clamp(2rem, 4vw, 3.75rem);
+  background: var(--color-fresh-cream);
+  color: var(--color-fresh-forest);
+  font-family: var(--font-fresh);
+}
+
+.about-freshsip__inner {
+  display: grid;
+  align-items: center;
+  gap: clamp(1.7rem, 4vw, 3rem);
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.about-freshsip__photo {
+  height: clamp(300px, 94vw, 520px);
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.about-freshsip__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-freshsip__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.85rem;
+  color: var(--color-fresh-orange-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.about-freshsip__eyebrow::before {
+  content: '';
+  width: 2.2rem;
+  height: 1px;
+  background: var(--color-fresh-orange);
+}
+
+.about-freshsip__title {
+  font-size: clamp(1.85rem, 5.4vw, 2.65rem);
+  font-weight: 750;
+  letter-spacing: -0.043em;
+  line-height: 1.05;
+}
+.about-freshsip__title span { color: var(--color-fresh-orange-heading); }
+
+.about-freshsip__description {
+  max-width: 37rem;
+  margin-top: 1rem;
+  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+  line-height: 1.7;
+}
+
+.about-freshsip__benefits {
+  display: grid;
+  gap: clamp(0.75rem, 1.4vw, 1.2rem);
+  margin-top: clamp(1.2rem, 2.2vw, 2rem);
+}
+
+.about-freshsip__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: clamp(1rem, 1.65vw, 1.5rem);
+  border: 1px solid #ebe0d2;
+  border-radius: 19px;
+  background: #fffaf2;
+  box-shadow: 0 5px 18px rgb(71 43 20 / 6%);
+}
+
+.about-freshsip__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #feebd9;
+  color: var(--color-fresh-orange);
+}
+
+.about-freshsip__benefits h3 {
+  font-size: clamp(1rem, 1.2vw, 1.12rem);
+  font-weight: 720;
+  line-height: 1.25;
+}
+.about-freshsip__benefits p {
+  margin-top: 0.35rem;
+  color: var(--color-fresh-copy);
+  font-size: clamp(0.875rem, 1.1vw, 0.98rem);
+  line-height: 1.5;
+}
+
+@media (min-width: 680px) {
+  .about-freshsip__benefits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .about-freshsip__benefits li { flex-direction: column; align-items: flex-start; }
+}
+
+@media (width > 1024px) {
+  .about-freshsip__inner { grid-template-columns: minmax(0, 36fr) minmax(0, 64fr); }
+  .about-freshsip__photo { height: clamp(520px, 37vw, 580px); }
+  .about-freshsip__title { font-size: clamp(44px, 3.65vw, 56px); }
+}
+
+@media (max-width: 1024px) {
+  .about-freshsip__photo {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .about-freshsip__photo img {
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+@media (640px <= width <= 1024px) {
+  .about-freshsip__inner {
+    grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
+    column-gap: clamp(16px, 3vw, 32px);
+  }
+
+  .about-freshsip__title { font-size: clamp(30px, 4.55vw, 44px); }
+  .about-freshsip__description { margin-top: 0.75rem; }
+
+  .about-freshsip__benefits {
+    grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+    grid-auto-rows: 1fr;
+    gap: clamp(0.5rem, 1.3vw, 0.85rem);
+    margin-top: 1rem;
+  }
+
+  .about-freshsip__benefits li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    padding: clamp(0.65rem, 1.35vw, 0.95rem);
+  }
+
+  .about-freshsip__icon { width: 42px; height: 42px; }
+  .about-freshsip__icon svg { width: 22px; height: 22px; }
+  .about-freshsip__benefits h3 { font-size: clamp(0.86rem, 1.55vw, 1rem); }
+  .about-freshsip__benefits p { font-size: clamp(0.8rem, 1.4vw, 0.875rem); }
+}
+
+@media (width < 640px) {
+  .about-freshsip { padding-inline: clamp(20px, 5.2vw, 24px); }
+  .about-freshsip__photo { justify-self: center; width: min(100%, 400px); }
+  .about-freshsip__title { font-size: clamp(28px, 7.5vw, 32px); }
+  .about-freshsip__benefits { grid-auto-rows: 1fr; }
+}

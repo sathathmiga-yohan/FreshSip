@@ -1,0 +1,30 @@
+@theme {
+  --color-surface: #ffffff;
+  --color-ink: #171717;
+  --spacing-section: 4rem;
+  --container-content: 72rem;
+  --radius-card: 1rem;
+}
+
+@theme static {
+  --color-fresh-cream: #faf8f3;
+  --color-fresh-forest: #103b28;
+  --color-fresh-orange: #ff7900;
+  --color-fresh-orange-heading: #e96900;
+  --color-fresh-orange-button: #ff7900;
+  --color-fresh-orange-dark: #ab3805;
+  --color-fresh-leaf: #498228;
+  --color-fresh-copy: #485248;
+  --color-fresh-divider: #dedccc;
+  --container-fresh: 100rem;
+  --font-fresh: system-ui, sans-serif;
+}
+
+:root {
+  --fresh-gutter: clamp(1.25rem, 9.3vw, 12rem);
+  --fresh-nav-height: clamp(4rem, 4.7vw, 5.4rem);
+}
+
+@media (max-width: 1050px) {
+  :root { --fresh-gutter: clamp(1.25rem, 5vw, 4rem); }
+}

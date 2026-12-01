@@ -1,0 +1,33 @@
+.flavours-intro, .juice-carousel {
+  background: var(--color-fresh-cream);
+  color: var(--color-fresh-forest);
+  font-family: var(--font-fresh);
+}
+
+.home-eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--color-fresh-orange-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.19em;
+}
+.home-heading {
+  font-size: 40px;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.home-copy {
+  color: var(--color-fresh-copy);
+  font-size: clamp(1rem, 1.4vw, 1.16rem);
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .home-heading { font-size: 34px; }
+}
+
+@media (max-width: 720px) {
+  .home-heading { font-size: 28px; }
+}

@@ -1,0 +1,18 @@
+.flavours-intro {
+  padding: clamp(1.75rem, 3.2vw, 3rem) var(--fresh-gutter) 20px;
+  text-align: center;
+}
+
+.flavours-intro__copy {
+  max-width: 75rem;
+  margin-inline: auto;
+}
+
+.flavours-intro .home-heading {
+  font-weight: 700;
+}
+
+.flavours-intro .home-copy {
+  margin-top: 0.45rem;
+  font-size: 15px;
+}
